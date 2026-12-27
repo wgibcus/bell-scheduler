@@ -1,0 +1,27 @@
+[package]
+name = "bell-scheduler"
+# New version: raise this, then run `python package_windows.py` (makes dist/<version>/).
+version = "0.1.9"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+windows-sys = { version="0.61.2", features=["Win32_System_Services","Win32_Foundation"] }
+eframe = { path = "vendor/egui/crates/eframe", default-features = false, features = ["default_fonts", "experimental", "glow", "wayland", "x11"] }
+chrono = { version = "0.4", features = ["serde"] }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ring = "0.17"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+base64 = "0.22"
+form_urlencoded = "1.2"
+subtle = "2"
+rand = "0.8"
+
+tempfile = "3"
+libloading = "0.8"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[patch.crates-io]
+winit = { git = "https://github.com/storytold/winit.git", rev = "3fd7ae64762f82a73b78bd24f453f82c4291067d" }
