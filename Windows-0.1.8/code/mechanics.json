@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "window width",
+      "group": "layout",
+      "value": 1120,
+      "unit": "points",
+      "source": "Desktop analysis ELF, function 0x7a3560 (src/main.rs main)"
+    },
+    {
+      "name": "window height",
+      "group": "layout",
+      "value": 756,
+      "unit": "points",
+      "source": "Desktop analysis ELF, function 0x7a3560 (src/main.rs main)"
+    },
+    {
+      "name": "minimum window width",
+      "group": "layout",
+      "value": 850,
+      "unit": "points",
+      "source": "Desktop analysis ELF, function 0x7a3560 (src/main.rs main)"
+    },
+    {
+      "name": "minimum window height",
+      "group": "layout",
+      "value": 660,
+      "unit": "points",
+      "source": "Desktop analysis ELF, function 0x7a3560 (src/main.rs main)"
+    },
+    {
+      "name": "sidebar width",
+      "group": "layout",
+      "value": 274,
+      "unit": "points",
+      "source": "Desktop analysis ELF, function 0x7a7b50 (src/main.rs Desk::dashboard)"
+    },
+    {
+      "name": "screenshot frame",
+      "group": "capture",
+      "value": 120,
+      "unit": "frames",
+      "source": "Desktop analysis ELF, function 0x7a7c80 (src/main.rs Desk::update)"
+    },
+    {
+      "name": "poll interval",
+      "group": "scheduler",
+      "value": 50,
+      "unit": "ms",
+      "source": "Desktop analysis ELF, function 0x7a7c80 (src/main.rs Desk::update)"
+    },
+    {
+      "name": "initial schedule active",
+      "group": "scheduler",
+      "value": false,
+      "source": "main.rs Desk::new, Windows handover requires inactive startup"
+    },
+    {
+      "name": "default new bell time",
+      "group": "editor",
+      "value": "09:00",
+      "source": "Desktop analysis ELF, functions 0x7a4ff0 and 0x7b60a0 (Editor::new and its default-time closure)"
+    },
+    {
+      "name": "default repeat mask",
+      "group": "editor",
+      "value": 31,
+      "source": "Desktop analysis ELF, functions 0x7a4ff0 and 0x7b60a0 (Editor::new and its default-time closure)"
+    },
+    {
+      "name": "bell name limit",
+      "group": "editor",
+      "value": 80,
+      "unit": "characters",
+      "source": "Desktop analysis ELF, function 0x7a64f0 (src/main.rs Desk::dialogs)"
+    },
+    {
+      "name": "clock format",
+      "group": "scheduler",
+      "value": "24-hour local time",
+      "source": "Desktop analysis ELF, function 0x7a9ac0 and 0x7a9780 (src/schedule.rs local_clock and parse_time)"
+    },
+    {
+      "name": "Short Day bit",
+      "group": "scheduler",
+      "value": 7,
+      "source": "Desktop analysis ELF, function 0x7a8eb0 (src/schedule.rs Clock::scheduled_day)"
+    },
+    {
+      "name": "Short Day expiration",
+      "group": "scheduler",
+      "value": "Manual override applies only to the current local date and expires at midnight.",
+      "source": "Desktop analysis ELF, functions 0x7a8eb0 and 0x7a7c80 (Clock::scheduled_day and desktop update)"
+    },
+    {
+      "name": "ring rule",
+      "group": "scheduler",
+      "value": "Match current minute, enabled bell and current day. Evaluate each local minute once per date, even while paused.",
+      "source": "Desktop analysis ELF, function 0x7a9180 (src/schedule.rs Ringer::due)"
+    },
+    {
+      "name": "next bell rule",
+      "group": "scheduler",
+      "value": "Earliest enabled match strictly after the current minute today, then future eligible days.",
+      "source": "Desktop analysis ELF, functions 0x7c8140, 0x7c82e0 and 0x7c8540 (src/schedule.rs next_bell)"
+    },
+    {
+      "name": "calendar rules",
+      "group": "scheduler",
+      "value": "Skip student-free dates and dates outside configured terms. Term end uses Short Day.",
+      "source": "Desktop analysis ELF, function 0x7eb4d0 (src/school_calendar.rs SchoolCalendar::day_on)"
+    },
+    {
+      "name": "default search horizon",
+      "group": "scheduler",
+      "value": 7,
+      "unit": "days",
+      "source": "Desktop analysis ELF, function 0x7eac80 (src/school_calendar.rs SchoolCalendar::search_ranges)"
+    },
+    {
+      "name": "starter bell times",
+      "group": "scheduler",
+      "value": "09:00, 10:30, 11:00, 12:30, 13:30, 15:30",
+      "source": "Desktop analysis ELF, function 0x7aea30 (src/schedule.rs examples)"
+    },
+    {
+      "name": "starter bell repeat mask",
+      "group": "scheduler",
+      "value": 31,
+      "source": "Desktop analysis ELF, function 0x7a9d40 (src/schedule.rs weekday_bell)"
+    },
+    {
+      "name": "starter bell sound indexes",
+      "group": "audio",
+      "value": "6 for every bell",
+      "source": "Owner request, 0.1.7 (originally 0, 1, 0, 0, 0, 2 in desktop analysis ELF function 0x7aea30)"
+    },
+    {
+      "name": "sound choices",
+      "group": "audio",
+      "value": "Warm chime, Bright bell, Double tone, School bell, Doorbell, Church bell, Australian school bell, No sound",
+      "source": "Desktop analysis ELF, functions 0x7a87c0 and 0x7ab220 (Sound::name and schedule::wave)"
+    },
+    {
+      "name": "manual bell sound",
+      "group": "audio",
+      "value": "Australian school bell",
+      "source": "Owner request, 0.1.7 (originally Warm chime in desktop analysis ELF functions 0x7a7860 and 0x7b7a60)"
+    },
+    {
+      "name": "default emergency sound",
+      "group": "audio",
+      "value": "Australian evacuation tone, 5.5 s, repeated until stopped",
+      "source": "Owner request, 0.1.7 (assets/australian-evacuation-tone.wav)"
+    },
+    {
+      "name": "sample rate",
+      "group": "audio",
+      "value": 22050,
+      "unit": "Hz",
+      "source": "Desktop analysis ELF, function 0x7a9e70 and 0x7c8980 (src/schedule.rs synthesize_wave)"
+    },
+    {
+      "name": "synthesized length",
+      "group": "audio",
+      "value": 1.5,
+      "unit": "seconds",
+      "source": "Desktop analysis ELF, function 0x7a9e70 and 0x7c8980 (src/schedule.rs synthesize_wave)"
+    },
+    {
+      "name": "warm chime notes",
+      "group": "audio",
+      "value": "523.25 Hz at 0 s; 783.99 Hz at 0.26 s",
+      "source": "Desktop analysis ELF, function 0x7a9e70 and 0x7c8980 (src/schedule.rs synthesize_wave)"
+    },
+    {
+      "name": "bright bell notes",
+      "group": "audio",
+      "value": "880 Hz at 0 s; 1318.5 Hz at 0.15 s",
+      "source": "Desktop analysis ELF, function 0x7a9e70 and 0x7c8980 (src/schedule.rs synthesize_wave)"
+    },
+    {
+      "name": "double tone notes",
+      "group": "audio",
+      "value": "659.3 Hz at 0 s and 0.45 s",
+      "source": "Desktop analysis ELF, function 0x7a9e70 and 0x7c8980 (src/schedule.rs synthesize_wave)"
+    },
+    {
+      "name": "synthesis envelope",
+      "group": "audio",
+      "value": "min(180t, 1) × exp(-5t), with partial at 2.01× frequency and relative amplitude 0.24; output scaled by 9000",
+      "source": "Desktop analysis ELF, function 0x7a9e70 and 0x7c8980 (src/schedule.rs synthesize_wave)"
+    },
+    {
+      "name": "schedule format",
+      "group": "storage",
+      "value": 11,
+      "source": "Desktop analysis ELF, function 0x7af5c0 (src/schedule.rs serialize)"
+    },
+    {
+      "name": "schedule file",
+      "group": "storage",
+      "value": "%ProgramData%/Bell Scheduler/Config/schedule.txt",
+      "source": "service.rs default_schedule_path"
+    },
+    {
+      "name": "ordinary day index",
+      "group": "scheduler",
+      "value": "(Monday-based weekday index + day offset) mod 7",
+      "source": "Desktop analysis ELF, function 0x7a8eb0 (Clock::scheduled_day)"
+    },
+    {
+      "name": "free-day search extension",
+      "group": "scheduler",
+      "value": 7,
+      "unit": "days per student-free date",
+      "source": "Desktop analysis ELF, function 0x7eac80 (SchoolCalendar::search_ranges)"
+    },
+    {
+      "name": "simultaneous ring order",
+      "group": "audio",
+      "value": "Play due bells in schedule order within a batch.",
+      "source": "Desktop analysis ELF, functions 0x7a9180 and 0x7a7c80 (Ringer::due and desktop update)"
+    },
+    {
+      "name": "RTP L16 payload type",
+      "value": 10,
+      "group": "Barix",
+      "source": "src/audio.rs Rtp::packet and Remote::output (new implementation)"
+    },
+    {
+      "name": "sample rate in Hz",
+      "value": 44100,
+      "group": "Barix",
+      "source": "src/audio.rs Rtp::packet and Remote::output (new implementation)"
+    },
+    {
+      "name": "stereo channels",
+      "value": 2,
+      "group": "Barix",
+      "source": "src/audio.rs Rtp::packet and Remote::output (new implementation)"
+    },
+    {
+      "name": "timestamp increment in frames",
+      "value": 220,
+      "group": "Barix",
+      "source": "src/audio.rs Rtp::packet and Remote::output (new implementation)"
+    },
+    {
+      "name": "RTP packet bytes",
+      "value": 892,
+      "group": "Barix",
+      "source": "src/audio.rs Rtp::packet and Remote::output (new implementation)"
+    },
+    {
+      "name": "sample byte order",
+      "value": "big endian",
+      "group": "Barix",
+      "source": "src/audio.rs Rtp::packet and Remote::output (new implementation)"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "file and microphone channels",
+      "value": 2,
+      "source": "bdbaee9f7050 function 0xb3bdd0"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "local playback with remote",
+      "value": true,
+      "source": "bdbaee9f7050 function 0xb3b570"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "Windows packet bytes",
+      "value": 888,
+      "source": "bdbaee9f7050 function 0x9d9b40"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "frames per packet",
+      "value": 220,
+      "source": "bdbaee9f7050 function 0x9d9b40"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "remote sample rate in Hz",
+      "value": 44100,
+      "source": "bdbaee9f7050 function 0x9d9b40"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "browser client list byte limit",
+      "value": 3000,
+      "source": "bdbaee9f7050 function 0xa34928"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "unique client addresses",
+      "value": true,
+      "source": "bdbaee9f7050 function 0xb394f0"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "short day bit index",
+      "value": 7,
+      "source": "bdbaee9f7050 function 0x9f2280"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "no-term inclusive horizon in days",
+      "value": "7 * (1 + free date count)",
+      "source": "bdbaee9f7050 function 0x9f2530"
+    },
+    {
+      "group": "Linux desktop before Barix",
+      "name": "today requires strictly later time",
+      "value": true,
+      "source": "bdbaee9f7050 function 0xa8ff50"
+    },
+    {
+      "group": "Q-SYS",
+      "name": "Default Core TCP port",
+      "value": 1710,
+      "source": "src/qsys.rs Config::plan, Config::addr and apply (new extension)"
+    },
+    {
+      "group": "Q-SYS",
+      "name": "Mute excluded zones before opening selected zones",
+      "value": true,
+      "source": "src/qsys.rs Config::plan, Config::addr and apply (new extension)"
+    },
+    {
+      "group": "Q-SYS",
+      "name": "Read back zone controls before playback",
+      "value": true,
+      "source": "src/qsys.rs Config::plan, Config::addr and apply (new extension)"
+    },
+    {
+      "group": "Q-SYS",
+      "name": "Default route for new zones",
+      "value": "muted",
+      "source": "src/qsys.rs Config::plan, Config::addr and apply (new extension)"
+    },
+    {
+      "group": "Barix",
+      "name": "Default multicast TTL",
+      "value": 1,
+      "source": "src/barix.rs Config and Panel (new extension)"
+    },
+    {
+      "group": "Barix",
+      "name": "Device monitor interval in seconds",
+      "value": 10,
+      "source": "src/barix.rs Config and Panel (new extension)"
+    },
+    {
+      "group": "Barix",
+      "name": "Maximum source ID",
+      "value": 5,
+      "source": "src/barix.rs Config and Panel (new extension)"
+    },
+    {
+      "group": "Barix",
+      "name": "Default routing",
+      "value": "All configured destinations",
+      "source": "src/barix.rs Config and Panel (new extension)"
+    },
+    {
+      "group": "Barix",
+      "name": "Empty custom route",
+      "value": "No Barix packets",
+      "source": "src/barix.rs Config and Panel (new extension)"
+    },
+    {
+      "name": "SIP listen port",
+      "group": "Phone paging",
+      "value": 5070,
+      "source": "BarixPaging Configuration.cs"
+    },
+    {
+      "name": "RTP port",
+      "group": "Phone paging",
+      "value": 31000,
+      "source": "BarixPaging Configuration.cs"
+    },
+    {
+      "name": "Default page seconds",
+      "group": "Phone paging",
+      "value": 180,
+      "source": "BarixPaging Configuration.cs"
+    },
+    {
+      "name": "Menu timeout seconds",
+      "group": "Phone paging",
+      "value": 10,
+      "source": "BarixPaging Configuration.cs"
+    },
+    {
+      "name": "Maximum choices",
+      "group": "Phone paging",
+      "value": 3,
+      "source": "BarixPaging PagingCall.cs"
+    },
+    {
+      "name": "RTP clock Hz",
+      "group": "Phone paging",
+      "value": 8000,
+      "source": "BarixPaging Audio.cs"
+    },
+    {
+      "name": "RTP samples per packet",
+      "group": "Phone paging",
+      "value": 160,
+      "source": "BarixPaging Audio.cs"
+    },
+    {
+      "name": "Global volume percent",
+      "group": "Phone paging",
+      "value": 70,
+      "source": "BarixPaging Configuration.cs"
+    },
+    {
+      "name": "Device volume percent",
+      "group": "Phone paging",
+      "value": 100,
+      "source": "BarixPaging Configuration.cs"
+    },
+    {
+      "name": "Default enabled",
+      "group": "Redback",
+      "value": false,
+      "source": "src/redback.rs Config (new extension)"
+    },
+    {
+      "name": "Default pulse seconds",
+      "group": "Redback",
+      "value": 1,
+      "source": "src/redback.rs Config (new extension)"
+    },
+    {
+      "name": "Relay channel",
+      "group": "Redback",
+      "value": 0,
+      "source": "src/redback.rs Config (new extension)"
+    },
+    {
+      "name": "Maximum pulse seconds",
+      "group": "Redback",
+      "value": 10,
+      "source": "src/redback.rs Config (new extension)"
+    },
+    {
+      "name": "Capture frame",
+      "value": 120,
+      "source": "main.rs Desk::ui",
+      "group": "Windows"
+    },
+    {
+      "name": "Microphone rate",
+      "value": 16000,
+      "source": "microphone.rs RATE",
+      "group": "Windows"
+    },
+    {
+      "name": "Phone sample rate",
+      "value": 8000,
+      "source": "phone.rs Config::clip",
+      "group": "Windows"
+    },
+    {
+      "name": "Background polling milliseconds",
+      "value": 50,
+      "source": "service.rs run",
+      "group": "Windows"
+    },
+    {
+      "name": "Windows keep awake flag",
+      "value": "0x80000001",
+      "source": "power.rs PowerGuard::update",
+      "group": "Windows"
+    },
+    {
+      "name": "music uploads",
+      "value": "%ProgramData%/Bell Scheduler/Music",
+      "group": "Windows",
+      "source": "library.rs for_schedule"
+    },
+    {
+      "name": "bell uploads",
+      "value": "%ProgramData%/Bell Scheduler/Bells",
+      "group": "Windows",
+      "source": "library.rs for_schedule"
+    },
+    {
+      "name": "service startup",
+      "value": "automatic",
+      "group": "Windows",
+      "source": "service.ps1"
+    },
+    {
+      "name": "confirmation QR size",
+      "value": 196,
+      "group": "Windows",
+      "source": "console.rs service-confirm"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+﻿Bell Scheduler for Windows 11 x64
+
+Open the installer (.msi). It asks no questions, needs no administrator rights, replaces the previous installed version, and includes everything the app needs. Open Bell Scheduler from the desktop or the Start menu. For no window at all, run: msiexec /i "Bell-Scheduler-VERSION.msi" /qn
+Your schedules, settings and music stay under ProgramData in Bell Scheduler when you update or uninstall. If you used an earlier unzipped copy, choose Stop service in it, turn off opening at sign-in, and delete its folder.
+New schedules start paused. Review your dates and settings and test with isolated speakers before enabling scheduling or network equipment. Import settings accepts the previous scheduler's exported backup. Check any old Linux media locations after importing.
+Start service asks for administrator approval and installs an automatic Windows service under Local Service. Stop service disables automatic startup. Stopping from the web lasts until restart. Stop before updating or uninstalling. The service copy in Program Files is separate from the desktop installation. Export and import existing settings from older versions and re-upload audio from personal folders. Set a password and enable network access before scanning the confirmation QR code.
+Use Windows Sound settings to select your input and output. Windows microphone access for desktop apps must be allowed for live announcements. Browser access needs a password. Keep network controls on a trusted network.
+This port uses the supplied scheduler project under the PolyForm Noncommercial License 1.0.0. Voice model notices and runtime component licences accompany their respective files. Use only with the permissions required by those licences.
