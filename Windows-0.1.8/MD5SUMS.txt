@@ -1,2 +1,0 @@
-0632a69d8d45e7dfc5dd1523de9b33e2  Bell-Scheduler-0.1.8.msi
-9fd0e8a2f6d814f20cfe0403e9b185b2  Bell-Scheduler-0.1.8-source.zip
